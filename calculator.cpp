@@ -1,8 +1,12 @@
-#include <bits/stdc++.h>
+#include <stdio.h>
 using namespace std;
 
 int add(int a, int b){
     return a + b;
+}
+
+int multiplication(int a, int b){
+    return a * b;
 }
 
 int main(){
